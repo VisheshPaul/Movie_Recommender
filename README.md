@@ -75,14 +75,7 @@ MovieDekho uses **Item-Based Collaborative Filtering**:
 - Genre-based filtering and search.
 - Hybrid recommendation algorithms.
 
-## 👨‍💻 Author
-
-**Vishesh Paul**
-
-- GitHub: [@VisheshPaul](https://github.com/VisheshPaul)
-
 ---
 
 ⭐ If you like this project, don't forget to give it a star!
 
-*Made with ❤️ using Python and Streamlit.*
